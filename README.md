@@ -1,4 +1,4 @@
-# Pinching-Antenna Systems (PASS): Power Radiation Model and Optimal Beamforming Design
+# Pinching-Antenna Systems (PASS) with Power Radiation Model and Optimal Beamforming Design
 This is code repository for our recent paper "Pinching-Antenna Systems (PASS): Power Radiation Model and Optimal Beamforming Design" accepted by IEEE Transactions on Communications (TCOM) [(https://ieeexplore.ieee.org/document/11263923)](https://ieeexplore.ieee.org/document/11263923).
 
 A pinching antenna system (PASS) relying on practical discrete activation is considered. We propose a novel adjustable power radiation model. By tuning the waveguide-antenna spacing to adjust coupling strength, it can achieve flexible or equal power radiation, without the need to modify the fabricated lengths of pinching antennas (PAs).
